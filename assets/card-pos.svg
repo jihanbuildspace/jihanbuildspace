@@ -6,15 +6,15 @@
 .card{animation:fl 7s ease-in-out infinite}@keyframes fl{0%,100%{stroke-opacity:.25}50%{stroke-opacity:.8}}
 .dot{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.9);opacity:.2}}</style>
 <rect class="card" x="1" y="1" width="488" height="360" rx="16" fill="url(#bg)" stroke="#a78bfa"/>
-<circle class="dot" cx="34" cy="34" r="4" fill="#a78bfa"/><text class="tg" x="46" y="38">WEB APP DAN AI</text>
+<circle class="dot" cx="34" cy="34" r="4" fill="#a78bfa"/><text class="tg" x="46" y="38">WEB APP AND AI</text>
 <text class="nm" x="28" y="76">POS Lumbung Kopi dan Roti</text>
-<text x="28" y="98" class="d">Kasir dan operasional multi-cabang dengan</text><text x="28" y="120" class="d">Lumbung AI Engine berbasis Gemini.</text>
+<text x="28" y="98" class="d">Multi-branch cashier and operations with a</text><text x="28" y="120" class="d">Gemini-powered Lumbung AI Engine.</text>
 <line x1="28" y1="144" x2="462" y2="144" stroke="#ffffff" stroke-opacity=".08"/>
-<text x="28" y="170" class="bl">Cabang: Tebet, Bintaro, Depok</text><text x="462" y="170" text-anchor="end" class="bv">3 cabang</text>
+<text x="28" y="170" class="bl">Branches: Tebet, Bintaro, Depok</text><text x="462" y="170" text-anchor="end" class="bv">3 branches</text>
 <rect x="28" y="178" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
-<rect x="28" y="178" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;434;434;0" keyTimes="0;0.05;0.25;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="204" class="bl">Analisis penjualan dan prediksi stok (Gemini)</text><text x="462" y="204" text-anchor="end" class="bv">AI</text>
+<rect x="28" y="178" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;434;434;0" keyTimes="0;0.05;0.25;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="204" class="bl">Sales analysis and stock forecast (Gemini)</text><text x="462" y="204" text-anchor="end" class="bv">AI</text>
 <rect x="28" y="212" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
-<rect x="28" y="212" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;369;369;0" keyTimes="0;0.11;0.31;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="238" class="bl">Proteksi stok anti-minus, verifikasi shift</text><text x="462" y="238" text-anchor="end" class="bv">Aman</text>
+<rect x="28" y="212" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;369;369;0" keyTimes="0;0.11;0.31;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="238" class="bl">Anti-negative stock guard, shift verification</text><text x="462" y="238" text-anchor="end" class="bv">Safe</text>
 <rect x="28" y="246" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
 <rect x="28" y="246" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;304;304;0" keyTimes="0;0.17;0.37;0.92;1" dur="9s" repeatCount="indefinite"/></rect>
 <g transform="translate(28,0)"><rect y="318" width="96" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="48" y="335" text-anchor="middle" class="ch">TypeScript</text></g><g transform="translate(132,0)"><rect y="318" width="59" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="30" y="335" text-anchor="middle" class="ch">React</text></g><g transform="translate(199,0)"><rect y="318" width="81" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="41" y="335" text-anchor="middle" class="ch">Supabase</text></g><g transform="translate(288,0)"><rect y="318" width="66" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="33" y="335" text-anchor="middle" class="ch">Gemini</text></g>

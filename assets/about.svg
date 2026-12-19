@@ -12,15 +12,15 @@
 <clipPath id="cc0"><rect x="28" y="76" height="28" width="0"><animate attributeName="width" values="0;0;91;91;0" keyTimes="0;0.040;0.100;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="cr0"><rect x="52" y="98" height="28" width="0"><animate attributeName="width" values="0;0;567;567;0" keyTimes="0;0.110;0.190;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
 <g clip-path="url(#cc0)"><text x="30" y="96" class="p">$</text><text x="52" y="96" class="c">whoami</text></g>
-<g clip-path="url(#cr0)"><text x="52" y="120" class="r">Jihan Kusumawardhani, Web Developer dan Data Enthusiast</text></g><clipPath id="cc1"><rect x="28" y="134" height="28" width="0"><animate attributeName="width" values="0;0;163;163;0" keyTimes="0;0.240;0.300;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cr0)"><text x="52" y="120" class="r">Jihan Kusumawardhani, Web Developer and Data Enthusiast</text></g><clipPath id="cc1"><rect x="28" y="134" height="28" width="0"><animate attributeName="width" values="0;0;163;163;0" keyTimes="0;0.240;0.300;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
 <clipPath id="cr1"><rect x="52" y="156" height="28" width="0"><animate attributeName="width" values="0;0;587;587;0" keyTimes="0;0.310;0.390;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<g clip-path="url(#cc1)"><text x="30" y="154" class="p">$</text><text x="52" y="154" class="c">cat fokus.txt</text></g>
-<g clip-path="url(#cr1)"><text x="52" y="178" class="r">React · TypeScript · Supabase · Python · Machine Learning</text></g><clipPath id="cc2"><rect x="28" y="192" height="28" width="0"><animate attributeName="width" values="0;0;193;193;0" keyTimes="0;0.440;0.500;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="cr2"><rect x="52" y="214" height="28" width="0"><animate attributeName="width" values="0;0;577;577;0" keyTimes="0;0.510;0.590;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<g clip-path="url(#cc2)"><text x="30" y="212" class="p">$</text><text x="52" y="212" class="c">cat sekarang.txt</text></g>
-<g clip-path="url(#cr2)"><text x="52" y="236" class="r">Membangun sistem berbasis data dan integrasi AI (Gemini)</text></g><clipPath id="cc3"><rect x="28" y="250" height="28" width="0"><animate attributeName="width" values="0;0;254;254;0" keyTimes="0;0.640;0.700;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<clipPath id="cr3"><rect x="52" y="272" height="28" width="0"><animate attributeName="width" values="0;0;516;516;0" keyTimes="0;0.710;0.790;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
-<g clip-path="url(#cc3)"><text x="30" y="270" class="p">$</text><text x="52" y="270" class="c">./terbuka_untuk --list</text></g>
-<g clip-path="url(#cr3)"><text x="52" y="294" class="r">freelance · kolaborasi · peluang kerja penuh waktu</text></g>
+<g clip-path="url(#cc1)"><text x="30" y="154" class="p">$</text><text x="52" y="154" class="c">cat focus.txt</text></g>
+<g clip-path="url(#cr1)"><text x="52" y="178" class="r">React · TypeScript · Supabase · Python · Machine Learning</text></g><clipPath id="cc2"><rect x="28" y="192" height="28" width="0"><animate attributeName="width" values="0;0;142;142;0" keyTimes="0;0.440;0.500;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="cr2"><rect x="52" y="214" height="28" width="0"><animate attributeName="width" values="0;0;587;587;0" keyTimes="0;0.510;0.590;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cc2)"><text x="30" y="212" class="p">$</text><text x="52" y="212" class="c">cat now.txt</text></g>
+<g clip-path="url(#cr2)"><text x="52" y="236" class="r">Building data-driven systems and AI integrations (Gemini)</text></g><clipPath id="cc3"><rect x="28" y="250" height="28" width="0"><animate attributeName="width" values="0;0;193;193;0" keyTimes="0;0.640;0.700;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="cr3"><rect x="52" y="272" height="28" width="0"><animate attributeName="width" values="0;0;526;526;0" keyTimes="0;0.710;0.790;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cc3)"><text x="30" y="270" class="p">$</text><text x="52" y="270" class="c">./open_to --list</text></g>
+<g clip-path="url(#cr3)"><text x="52" y="294" class="r">freelance · collaboration · full-time opportunities</text></g>
 <g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.85;0.88;0.95;1" dur="20s" repeatCount="indefinite"/><text x="30" y="318" class="p">$</text><rect class="cur" x="52" y="302" width="10" height="20" fill="#5eead4"/></g>
 </svg>

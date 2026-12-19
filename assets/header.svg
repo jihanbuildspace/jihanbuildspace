@@ -62,14 +62,14 @@
     </g></g>
     <!-- text -->
     <g class="t">
-      <text class="rise d1" x="60" y="70" font-size="15" fill="#5eead4" letter-spacing="4">HELLO, SAYA</text>
+      <text class="rise d1" x="60" y="70" font-size="15" fill="#5eead4" letter-spacing="4">HELLO, I'M</text>
       <text class="rise d2" x="60" y="140" font-size="54" font-weight="700" fill="url(#name)">Jihan</text>
       <text class="rise d3" x="60" y="198" font-size="54" font-weight="700" fill="url(#name)">Kusumawardhani</text>
       <g font-size="20" fill="#e2e8f0">
         <text class="l1" x="62" y="244">Web Developer</text>
         <text class="l2" x="62" y="244">Data Enthusiast</text>
         <text class="l3" x="62" y="244">AI Builder</text>
-        <text class="l4" x="62" y="244">Terbuka untuk kolaborasi</text>
+        <text class="l4" x="62" y="244">Open to collaboration</text>
       </g>
       <circle class="pulse" cx="48" cy="238" r="5" fill="#34d399"/>
     </g>

@@ -9,7 +9,7 @@
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 </style>
 <rect x="0" y="8" width="6" height="34" rx="3" fill="url(#g)"><animate attributeName="height" values="0;34" dur=".6s" fill="freeze"/></rect>
-<text class="h" x="20" y="36">Aktivitas GitHub</text>
-<text class="s" x="22" y="60">Ringkasan kontribusi publik</text>
+<text class="h" x="20" y="36">GitHub Activity</text>
+<text class="s" x="22" y="60">Summary of public contributions</text>
 <rect class="u" x="20" y="66" width="120" height="2" rx="1" fill="url(#g)"/>
 </svg>

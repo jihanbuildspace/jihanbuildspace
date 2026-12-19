@@ -7,14 +7,14 @@
 .dot{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.9);opacity:.2}}</style>
 <rect class="card" x="1" y="1" width="488" height="360" rx="16" fill="url(#bg)" stroke="#5eead4"/>
 <circle class="dot" cx="34" cy="34" r="4" fill="#5eead4"/><text class="tg" x="46" y="38">DATA SCIENCE</text>
-<text class="nm" x="28" y="76">Prediksi Dropout Mahasiswa</text>
-<text x="28" y="98" class="d">Dashboard Metabase (17 kartu) dan prototype</text><text x="28" y="120" class="d">Streamlit untuk mendeteksi risiko dropout.</text>
+<text class="nm" x="28" y="76">Student Dropout Prediction</text>
+<text x="28" y="98" class="d">Metabase dashboard (17 cards) and a Streamlit</text><text x="28" y="120" class="d">prototype that flags dropout risk.</text>
 <line x1="28" y1="144" x2="462" y2="144" stroke="#ffffff" stroke-opacity=".08"/>
-<text x="28" y="170" class="bl">ROC-AUC (data uji)</text><text x="462" y="170" text-anchor="end" class="bv">0,975</text>
+<text x="28" y="170" class="bl">ROC-AUC (test set)</text><text x="462" y="170" text-anchor="end" class="bv">0.975</text>
 <rect x="28" y="178" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
-<rect x="28" y="178" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;423;423;0" keyTimes="0;0.05;0.25;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="204" class="bl">Recall dropout</text><text x="462" y="204" text-anchor="end" class="bv">0,94</text>
+<rect x="28" y="178" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;423;423;0" keyTimes="0;0.05;0.25;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="204" class="bl">Dropout recall</text><text x="462" y="204" text-anchor="end" class="bv">0.94</text>
 <rect x="28" y="212" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
-<rect x="28" y="212" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;407;407;0" keyTimes="0;0.11;0.31;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="238" class="bl">Precision</text><text x="462" y="238" text-anchor="end" class="bv">0,86</text>
+<rect x="28" y="212" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;407;407;0" keyTimes="0;0.11;0.31;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="238" class="bl">Precision</text><text x="462" y="238" text-anchor="end" class="bv">0.86</text>
 <rect x="28" y="246" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
 <rect x="28" y="246" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;372;372;0" keyTimes="0;0.17;0.37;0.92;1" dur="9s" repeatCount="indefinite"/></rect>
 <g transform="translate(28,0)"><rect y="318" width="66" height="26" rx="13" fill="#5eead4" fill-opacity=".12" stroke="#5eead4" stroke-opacity=".5"/><text x="33" y="335" text-anchor="middle" class="ch">Python</text></g><g transform="translate(102,0)"><rect y="318" width="111" height="26" rx="13" fill="#5eead4" fill-opacity=".12" stroke="#5eead4" stroke-opacity=".5"/><text x="55" y="335" text-anchor="middle" class="ch">scikit-learn</text></g><g transform="translate(221,0)"><rect y="318" width="89" height="26" rx="13" fill="#5eead4" fill-opacity=".12" stroke="#5eead4" stroke-opacity=".5"/><text x="44" y="335" text-anchor="middle" class="ch">Streamlit</text></g><g transform="translate(318,0)"><rect y="318" width="81" height="26" rx="13" fill="#5eead4" fill-opacity=".12" stroke="#5eead4" stroke-opacity=".5"/><text x="41" y="335" text-anchor="middle" class="ch">Metabase</text></g>
