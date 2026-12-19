@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+<style>
+.h{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:30px;font-weight:700;fill:#0f172a;opacity:0;animation:in .9s ease-out .1s forwards}
+.s{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#475569;opacity:0;animation:in .9s ease-out .35s forwards}
+.u{transform-origin:0 0;animation:grow 1s ease-out .2s both}
+@media (prefers-color-scheme:dark){.h{fill:#f1f5f9}.s{fill:#94a3b8}}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<rect x="0" y="8" width="6" height="34" rx="3" fill="url(#g)"><animate attributeName="height" values="0;34" dur=".6s" fill="freeze"/></rect>
+<text class="h" x="20" y="36">Tech Stack</text>
+<text class="s" x="22" y="60">Teknologi yang saya pakai sehari-hari</text>
+<rect class="u" x="20" y="66" width="120" height="2" rx="1" fill="url(#g)"/>
+</svg>

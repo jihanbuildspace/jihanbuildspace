@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#10253a"/><stop offset="1" stop-color="#0f3b3a"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4"><animate attributeName="stop-color" values="#5eead4;#60a5fa;#a78bfa;#5eead4" dur="8s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#60a5fa"><animate attributeName="stop-color" values="#60a5fa;#a78bfa;#5eead4;#60a5fa" dur="8s" repeatCount="indefinite"/></stop>
+    </linearGradient>
+    <radialGradient id="glow1"><stop offset="0" stop-color="#5eead4" stop-opacity=".35"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2"><stop offset="0" stop-color="#818cf8" stop-opacity=".35"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="1000" height="300" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:'Fira Code','Consolas',monospace}
+    .float1{animation:f1 9s ease-in-out infinite}
+    .float2{animation:f2 12s ease-in-out infinite}
+    .float3{animation:f3 7s ease-in-out infinite}
+    @keyframes f1{0%,100%{transform:translate(0,0)}50%{transform:translate(40px,30px)}}
+    @keyframes f2{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,-25px)}}
+    @keyframes f3{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+    .rise{opacity:0;animation:rise 1.2s ease-out forwards}
+    @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+    .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+    .blink{animation:bl 1s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .tw{opacity:0}
+    .l1{opacity:0;animation:tw 12s infinite both}
+    .l2{opacity:0;animation:tw 12s infinite both;animation-delay:3s}
+    .l3{opacity:0;animation:tw 12s infinite both;animation-delay:6s}
+    .l4{opacity:0;animation:tw 12s infinite both;animation-delay:9s}
+    @keyframes tw{0%{opacity:0}2%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
+    .pulse{animation:pu 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+    @keyframes pu{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.8);opacity:.2}}
+    .dash{stroke-dasharray:6 10;animation:da 3s linear infinite}
+    @keyframes da{to{stroke-dashoffset:-64}}
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <g class="float1"><circle cx="150" cy="70" r="170" fill="url(#glow1)"/></g>
+    <g class="float2"><circle cx="860" cy="240" r="190" fill="url(#glow2)"/></g>
+    <!-- grid -->
+    <g stroke="#ffffff" stroke-opacity=".05">
+      <path d="M0 60H1000M0 120H1000M0 180H1000M0 240H1000"/><path d="M100 0V300M200 0V300M300 0V300M400 0V300M500 0V300M600 0V300M700 0V300M800 0V300M900 0V300"/>
+    </g>
+    <!-- floating dots -->
+    <g class="float3" fill="#5eead4"><circle cx="80" cy="230" r="3"/><circle cx="930" cy="60" r="3"/><circle cx="640" cy="40" r="2.5"/></g>
+    <g class="float1" fill="#a78bfa"><circle cx="300" cy="260" r="3"/><circle cx="760" cy="150" r="2.5"/><circle cx="40" cy="120" r="2"/></g>
+    <g class="float2" fill="#60a5fa"><circle cx="540" cy="270" r="3"/><circle cx="880" cy="190" r="2.5"/></g>
+    <!-- code window on right -->
+    <g transform="translate(700,70)"><g class="float3">
+      <rect width="250" height="150" rx="12" fill="#0b1220" fill-opacity=".85" stroke="#5eead4" stroke-opacity=".35"/>
+      <circle cx="18" cy="18" r="5" fill="#f87171"/><circle cx="36" cy="18" r="5" fill="#fbbf24"/><circle cx="54" cy="18" r="5" fill="#34d399"/>
+      <g class="mono" font-size="13">
+        <text x="18" y="52" fill="#94a3b8">const <tspan fill="#5eead4">jihan</tspan> = {</text>
+        <text x="34" y="74" fill="#cbd5e1">web: <tspan fill="#fbbf24">"React + TS"</tspan>,</text>
+        <text x="34" y="96" fill="#cbd5e1">data: <tspan fill="#fbbf24">"Python + ML"</tspan>,</text>
+        <text x="34" y="118" fill="#cbd5e1">ai: <tspan fill="#fbbf24">"Gemini"</tspan></text>
+        <text x="18" y="140" fill="#94a3b8">}<tspan class="blink" fill="#5eead4"> |</tspan></text>
+      </g>
+    </g></g>
+    <!-- text -->
+    <g class="t">
+      <text class="rise d1" x="60" y="70" font-size="15" fill="#5eead4" letter-spacing="4">HELLO, SAYA</text>
+      <text class="rise d2" x="60" y="140" font-size="54" font-weight="700" fill="url(#name)">Jihan</text>
+      <text class="rise d3" x="60" y="198" font-size="54" font-weight="700" fill="url(#name)">Kusumawardhani</text>
+      <g font-size="20" fill="#e2e8f0">
+        <text class="l1" x="62" y="244">Web Developer</text>
+        <text class="l2" x="62" y="244">Data Enthusiast</text>
+        <text class="l3" x="62" y="244">AI Builder</text>
+        <text class="l4" x="62" y="244">Terbuka untuk kolaborasi</text>
+      </g>
+      <circle class="pulse" cx="48" cy="238" r="5" fill="#34d399"/>
+    </g>
+    <line class="dash" x1="60" y1="262" x2="640" y2="262" stroke="#5eead4" stroke-opacity=".5" stroke-width="2"/>
+  </g>
+</svg>

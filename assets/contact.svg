@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset=".6" stop-color="#10253a"/><stop offset="1" stop-color="#0f3b3a"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="260" rx="18"/></clipPath></defs>
+<style>.t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.w1{animation:w1 9s linear infinite}.w2{animation:w1 14s linear infinite reverse}
+@keyframes w1{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+.rise{opacity:0;animation:r 1s ease-out forwards}@keyframes r{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.mail{animation:bob 3s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}</style>
+<g clip-path="url(#c)">
+<rect width="1000" height="260" fill="url(#bg)"/>
+<g class="w2" opacity=".5"><path d="M0 200 Q125 170 250 200 T500 200 T750 200 T1000 200 T1250 200 T1500 200 V260 H0Z" fill="#5eead4" fill-opacity=".18"/></g>
+<g class="w1"><path d="M0 220 Q125 190 250 220 T500 220 T750 220 T1000 220 T1250 220 T1500 220 V260 H0Z" fill="#60a5fa" fill-opacity=".22"/></g>
+<g class="t" text-anchor="middle">
+<text class="rise" style="animation-delay:.2s" x="500" y="84" font-size="38" font-weight="700" fill="url(#g)">Punya ide atau proyek?</text>
+<text class="rise" style="animation-delay:.6s" x="500" y="122" font-size="18" fill="#cbd5e1">Data, aplikasi web, atau integrasi AI. Mari kita kerjakan bersama.</text>
+<g class="mail"><text class="rise" style="animation-delay:1s" x="500" y="176" font-size="22" font-weight="600" fill="#f1f5f9">jihankusumawwardhani@gmail.com</text></g>
+<text class="rise" style="animation-delay:1.3s" x="500" y="204" font-size="15" fill="#94a3b8">linkedin.com/in/jihankusumaw</text>
+</g></g></svg>

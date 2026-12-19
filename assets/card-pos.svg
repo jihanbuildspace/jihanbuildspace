@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="362" viewBox="0 0 490 362">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#10253a"/></linearGradient>
+<linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+<style>.tg{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:3px;fill:#a78bfa;font-weight:600}.nm{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:24px;font-weight:700;fill:#f1f5f9}.d{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;fill:#a8b5c8}
+.bl{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;fill:#cbd5e1}.bv{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;fill:#f1f5f9}.ch{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:12px;font-weight:600;fill:#e2e8f0}
+.card{animation:fl 7s ease-in-out infinite}@keyframes fl{0%,100%{stroke-opacity:.25}50%{stroke-opacity:.8}}
+.dot{animation:pu 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pu{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.9);opacity:.2}}</style>
+<rect class="card" x="1" y="1" width="488" height="360" rx="16" fill="url(#bg)" stroke="#a78bfa"/>
+<circle class="dot" cx="34" cy="34" r="4" fill="#a78bfa"/><text class="tg" x="46" y="38">WEB APP DAN AI</text>
+<text class="nm" x="28" y="76">POS Lumbung Kopi dan Roti</text>
+<text x="28" y="98" class="d">Kasir dan operasional multi-cabang dengan</text><text x="28" y="120" class="d">Lumbung AI Engine berbasis Gemini.</text>
+<line x1="28" y1="144" x2="462" y2="144" stroke="#ffffff" stroke-opacity=".08"/>
+<text x="28" y="170" class="bl">Cabang: Tebet, Bintaro, Depok</text><text x="462" y="170" text-anchor="end" class="bv">3 cabang</text>
+<rect x="28" y="178" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
+<rect x="28" y="178" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;434;434;0" keyTimes="0;0.05;0.25;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="204" class="bl">Analisis penjualan dan prediksi stok (Gemini)</text><text x="462" y="204" text-anchor="end" class="bv">AI</text>
+<rect x="28" y="212" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
+<rect x="28" y="212" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;369;369;0" keyTimes="0;0.11;0.31;0.92;1" dur="9s" repeatCount="indefinite"/></rect><text x="28" y="238" class="bl">Proteksi stok anti-minus, verifikasi shift</text><text x="462" y="238" text-anchor="end" class="bv">Aman</text>
+<rect x="28" y="246" width="434" height="8" rx="4" fill="#ffffff" fill-opacity=".08"/>
+<rect x="28" y="246" height="8" rx="4" fill="url(#ac)" width="0"><animate attributeName="width" values="0;0;304;304;0" keyTimes="0;0.17;0.37;0.92;1" dur="9s" repeatCount="indefinite"/></rect>
+<g transform="translate(28,0)"><rect y="318" width="96" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="48" y="335" text-anchor="middle" class="ch">TypeScript</text></g><g transform="translate(132,0)"><rect y="318" width="59" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="30" y="335" text-anchor="middle" class="ch">React</text></g><g transform="translate(199,0)"><rect y="318" width="81" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="41" y="335" text-anchor="middle" class="ch">Supabase</text></g><g transform="translate(288,0)"><rect y="318" width="66" height="26" rx="13" fill="#a78bfa" fill-opacity=".12" stroke="#a78bfa" stroke-opacity=".5"/><text x="33" y="335" text-anchor="middle" class="ch">Gemini</text></g>
+</svg>
