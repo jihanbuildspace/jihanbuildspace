@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14040a"/><stop offset="1" stop-color="#2d0b17"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#fda4af" stop-opacity=".2"/><stop offset="1" stop-color="#f43f5e" stop-opacity=".08"/></linearGradient></defs>
+<style>.p{font-family:'Fira Code','Consolas','DejaVu Sans Mono',monospace;font-size:17px;fill:#fda4af}.c{font-family:'Fira Code','Consolas','DejaVu Sans Mono',monospace;font-size:17px;fill:#fde8ea}.r{font-family:'Fira Code','Consolas','DejaVu Sans Mono',monospace;font-size:17px;fill:#fbbf24}
+.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}.gl{animation:gl 5s ease-in-out infinite}@keyframes gl{0%,100%{stroke-opacity:.2}50%{stroke-opacity:.9}}</style>
+<rect x="1" y="1" width="998" height="358" rx="18" fill="url(#bg)" stroke="#fda4af" stroke-opacity=".3"/>
+<rect class="gl" x="1" y="1" width="998" height="358" rx="18" fill="none" stroke="#f43f5e"/>
+<rect x="1" y="1" width="998" height="44" rx="18" fill="url(#bar)"/>
+<circle cx="28" cy="23" r="6" fill="#f87171"/><circle cx="50" cy="23" r="6" fill="#fbbf24"/><circle cx="72" cy="23" r="6" fill="#34d399"/>
+<text x="500" y="28" text-anchor="middle" style="font-family:'Fira Code','Consolas','DejaVu Sans Mono',monospace;font-size:13px;fill:#c9a0a8">jihan@portfolio: ~</text>
+<clipPath id="cc0"><rect x="28" y="76" height="28" width="0"><animate attributeName="width" values="0;0;91;91;0" keyTimes="0;0.040;0.100;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="cr0"><rect x="52" y="98" height="28" width="0"><animate attributeName="width" values="0;0;567;567;0" keyTimes="0;0.110;0.190;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cc0)"><text x="30" y="96" class="p">$</text><text x="52" y="96" class="c">whoami</text></g>
+<g clip-path="url(#cr0)"><text x="52" y="120" class="r">Jihan Kusumawardhani, Web Developer and Data Enthusiast</text></g><clipPath id="cc1"><rect x="28" y="134" height="28" width="0"><animate attributeName="width" values="0;0;163;163;0" keyTimes="0;0.240;0.300;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="cr1"><rect x="52" y="156" height="28" width="0"><animate attributeName="width" values="0;0;587;587;0" keyTimes="0;0.310;0.390;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cc1)"><text x="30" y="154" class="p">$</text><text x="52" y="154" class="c">cat focus.txt</text></g>
+<g clip-path="url(#cr1)"><text x="52" y="178" class="r">React · TypeScript · Supabase · Python · Machine Learning</text></g><clipPath id="cc2"><rect x="28" y="192" height="28" width="0"><animate attributeName="width" values="0;0;142;142;0" keyTimes="0;0.440;0.500;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="cr2"><rect x="52" y="214" height="28" width="0"><animate attributeName="width" values="0;0;587;587;0" keyTimes="0;0.510;0.590;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cc2)"><text x="30" y="212" class="p">$</text><text x="52" y="212" class="c">cat now.txt</text></g>
+<g clip-path="url(#cr2)"><text x="52" y="236" class="r">Building data-driven systems and AI integrations (Gemini)</text></g><clipPath id="cc3"><rect x="28" y="250" height="28" width="0"><animate attributeName="width" values="0;0;193;193;0" keyTimes="0;0.640;0.700;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="cr3"><rect x="52" y="272" height="28" width="0"><animate attributeName="width" values="0;0;526;526;0" keyTimes="0;0.710;0.790;0.95;1" dur="20s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#cc3)"><text x="30" y="270" class="p">$</text><text x="52" y="270" class="c">./open_to --list</text></g>
+<g clip-path="url(#cr3)"><text x="52" y="294" class="r">freelance · collaboration · full-time opportunities</text></g>
+<g><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.85;0.88;0.95;1" dur="20s" repeatCount="indefinite"/><text x="30" y="318" class="p">$</text><rect class="cur" x="52" y="302" width="10" height="20" fill="#fda4af"/></g>
+</svg>
