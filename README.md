@@ -43,39 +43,20 @@
 
 <img src="assets/v2/t-repos.svg" width="100%" alt="More Repositories">
 
+<a href="https://github.com/jihanbuildspace/end-to-end-mlops-pipeline-2025"><img src="assets/v2/repo-01.svg" width="32%" alt="end-to-end-mlops-pipeline-2025"></a>
+<a href="https://github.com/jihanbuildspace/eksperimen_SML-2025"><img src="assets/v2/repo-02.svg" width="32%" alt="eksperimen_SML-2025"></a>
+<a href="https://github.com/jihanbuildspace/Workflow-CI"><img src="assets/v2/repo-03.svg" width="32%" alt="Workflow-CI"></a>
+<a href="https://github.com/jihanbuildspace/data-engineer-dummy-project"><img src="assets/v2/repo-04.svg" width="32%" alt="data-engineer-dummy-project"></a>
+<a href="https://github.com/jihanbuildspace/portal-hris-2026"><img src="assets/v2/repo-05.svg" width="32%" alt="portal-hris-2026"></a>
+<a href="https://github.com/jihanbuildspace/karsa-tiket-2026"><img src="assets/v2/repo-06.svg" width="32%" alt="karsa-tiket-2026"></a>
+<a href="https://github.com/jihanbuildspace/dapur-nia-2026"><img src="assets/v2/repo-07.svg" width="32%" alt="dapur-nia-2026"></a>
+<a href="https://github.com/jihanbuildspace/bengkel-sigap-2026"><img src="assets/v2/repo-08.svg" width="32%" alt="bengkel-sigap-2026"></a>
+<a href="https://github.com/jihanbuildspace/portal-janji-senyum-rekah-2026"><img src="assets/v2/repo-09.svg" width="32%" alt="portal-janji-senyum-rekah-2026"></a>
+<a href="https://github.com/jihanbuildspace/portofolio-data"><img src="assets/v2/repo-10.svg" width="32%" alt="portofolio-data"></a>
+<a href="https://github.com/jihanbuildspace/portofolio-administrasi"><img src="assets/v2/repo-11.svg" width="32%" alt="portofolio-administrasi"></a>
+<a href="https://github.com/jihanbuildspace?tab=repositories"><img src="assets/v2/repo-12.svg" width="32%" alt="See all repositories"></a>
+
 </div>
-
-<details open>
-<summary><b>Data science and MLOps</b></summary>
-<br>
-
-- [end-to-end-mlops-pipeline-2025](https://github.com/jihanbuildspace/end-to-end-mlops-pipeline-2025): end-to-end MLOps pipeline (Python)
-- [eksperimen_SML-2025](https://github.com/jihanbuildspace/eksperimen_SML-2025): machine learning experiments (Jupyter Notebook)
-- [Workflow-CI](https://github.com/jihanbuildspace/Workflow-CI): CI workflow for a machine learning model (Python)
-- [data-engineer-dummy-project](https://github.com/jihanbuildspace/data-engineer-dummy-project): data engineering practice project (Python)
-
-</details>
-
-<details open>
-<summary><b>Web apps</b></summary>
-<br>
-
-- [portal-hris-2026](https://github.com/jihanbuildspace/portal-hris-2026) (JavaScript)
-- [karsa-tiket-2026](https://github.com/jihanbuildspace/karsa-tiket-2026) (JavaScript)
-- [dapur-nia-2026](https://github.com/jihanbuildspace/dapur-nia-2026) (TypeScript)
-- [bengkel-sigap-2026](https://github.com/jihanbuildspace/bengkel-sigap-2026) (HTML)
-- [portal-janji-senyum-rekah-2026](https://github.com/jihanbuildspace/portal-janji-senyum-rekah-2026) (JavaScript)
-
-</details>
-
-<details open>
-<summary><b>Portfolios</b></summary>
-<br>
-
-- [portofolio-data](https://github.com/jihanbuildspace/portofolio-data): data portfolio
-- [portofolio-administrasi](https://github.com/jihanbuildspace/portofolio-administrasi): administration portfolio
-
-</details>
 
 <div align="center">
 
